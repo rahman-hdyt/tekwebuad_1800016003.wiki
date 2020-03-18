@@ -3,17 +3,7 @@ Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbas
 Berbeda dengan bahasa pemrograman sisi server pada umumnya yang bersifat blocking, Node.js bersifat non-blocking, sebagaimana halnya JavaScript bekerja. Node.js berjalan dengan basis event (event-driven). Maksud dari Blocking secara sederhana adalah, bahwa suatu kode program akan dijalankan hingga selesai, baru kemudian beralih ke kode program selanjutnya.
 
 **- EKOSISTEM SISTEM OPERASI PERANGKAT**
-1. kompatibel di semua perangkat
- windows 10 tidak hanya bisa dijalankan di komputer, notebook, dan netbook saja, akan tetapi sistem ini juga bisa dijalankan di smartphone atau tablet 
-2. dilengkapi dengan teknologi virtual dekstop
-virtual dekstopadalah teknologi yang memampukan anda untuk membuat beberapa dekstop dengan tema dan tujuan yang berbeda. teknologi ini pun bisa memudahkan anda mencari file dengan sangat cepat dan akurat
- 3. start menu yang bagus dan dinamis
- jika dilihat sekilas tampilan menu pada windows 10 nampak seperti penggabungan dari versi windows sebelum nya. start menu pada windwos 10 sangat mudah di mengerti dan lebih mudah di gunakan dari windows sebelumnya
-4. membuka beberapa aplikasi dalam satu layar/bersamaan
-ini adalah salah satu keunggulan yang banyak membantu orang-orang yang sibuk pada windows 10 kita bisa membuka beberapa aplikasi dan menampilkannya pada layar secara berdampingan, dengan cara memencet tombol windows+arah panah (kanan-kiri) secara bersamaan
-5. penambahan aplikasi command 
-dengan aplikasi ini anda bisa berinteraksi dengan komputer memalui aplikasi command.
-
+Sistem Operasi pada perangkat saya adalah windows 10 pro 64-bit
 **- LANGKAH-LANGKAH INSTALAASI NodeJs**
 1.       Download Node.JS Installer pada website resminya di https://nodejs.org/download/
 2.       Jalankan file msi yang sudah didownload.
