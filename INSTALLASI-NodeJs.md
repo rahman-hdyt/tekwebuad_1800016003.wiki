@@ -3,6 +3,7 @@ Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbas
 Berbeda dengan bahasa pemrograman sisi server pada umumnya yang bersifat blocking, Node.js bersifat non-blocking, sebagaimana halnya JavaScript bekerja. Node.js berjalan dengan basis event (event-driven). Maksud dari Blocking secara sederhana adalah, bahwa suatu kode program akan dijalankan hingga selesai, baru kemudian beralih ke kode program selanjutnya.
 
 **- EKOSISTEM SISTEM OPERASI PERANGKAT**
+
 Sistem Operasi pada perangkat saya adalah windows 10 pro 64-bit
 
 **- LANGKAH-LANGKAH INSTALAASI NodeJs**
