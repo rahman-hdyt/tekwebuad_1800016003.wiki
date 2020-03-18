@@ -4,6 +4,7 @@ Berbeda dengan bahasa pemrograman sisi server pada umumnya yang bersifat blockin
 
 **- EKOSISTEM SISTEM OPERASI PERANGKAT**
 Sistem Operasi pada perangkat saya adalah windows 10 pro 64-bit
+
 **- LANGKAH-LANGKAH INSTALAASI NodeJs**
 1.       Download Node.JS Installer pada website resminya di https://nodejs.org/download/
 2.       Jalankan file msi yang sudah didownload.
