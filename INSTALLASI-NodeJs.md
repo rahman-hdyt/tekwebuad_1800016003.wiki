@@ -32,3 +32,4 @@ _npm -v_
 untuk melihat versi npm yang terinstall
 
 
+![ss](https://user-images.githubusercontent.com/62318109/76924865-46678400-690a-11ea-9e6a-11f8443912d7.png)
