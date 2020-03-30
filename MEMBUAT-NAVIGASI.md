@@ -6,3 +6,5 @@
 
 ![3](https://user-images.githubusercontent.com/62318109/77904906-89810a00-72af-11ea-8b84-a71d19663881.JPG)
 4. Akan terbentuk folder pages yang berisi folder home dan student pada folder src/app
+
+![4](https://user-images.githubusercontent.com/62318109/77905058-cf3dd280-72af-11ea-80a9-6a977193fcac.JPG)
